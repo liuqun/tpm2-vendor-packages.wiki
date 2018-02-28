@@ -7,4 +7,4 @@ tpm2-vendor-packages is a collection of all TPM 2.0 packages from 3rd-party vend
 - [swtpm](https://github.com/stefanberger/swtpm/wiki)/libtpms 开源项目, 作者 Stefan Berger, 通过 libtpms 同时支持 TPM 1.2 和 2.0 两种设备的仿真
 
 还有一款古老的TPM1.2仿真器
-- [tpm-emulator](https://github.com/PeterHuewe/tpm-emulator] 当前由 Peter Huewe 个人维护, 代码基于 Berlios 公司的 TPM 1.2 Emulator 衍生而来
+- [tpm-emulator](https://github.com/PeterHuewe/tpm-emulator) 当前由 Peter Huewe 个人维护, 代码基于 Berlios 公司的 TPM 1.2 Emulator 衍生而来
